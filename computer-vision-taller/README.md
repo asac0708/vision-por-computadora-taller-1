@@ -104,4 +104,4 @@ Al ejecutar `main.py`, se generan 9 imágenes de salida:
 
 ## Autor
 
-Computer Vision Taller
+Ana Sofia Avila
